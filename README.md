@@ -17,10 +17,10 @@ client ──▶ nginx :80 ──/api──▶ node-app :3000 ──▶ mongo
 | `POST` | `/api/v1/users/signup` | | Create an account (bcrypt-hashed password) |
 | `POST` | `/api/v1/users/login` | | Log in and start a Redis-backed session |
 | `GET` | `/api/v1/posts` | | List posts |
-| `POST` | `/api/v1/posts` | ✔ | Create a post |
+| `POST` | `/api/v1/posts` | Yes | Create a post |
 | `GET` | `/api/v1/posts/:id` | | Get a post |
-| `PATCH` | `/api/v1/posts/:id` | ✔ | Update a post |
-| `DELETE` | `/api/v1/posts/:id` | ✔ | Delete a post |
+| `PATCH` | `/api/v1/posts/:id` | Yes | Update a post |
+| `DELETE` | `/api/v1/posts/:id` | Yes | Delete a post |
 
 ## Running it
 
